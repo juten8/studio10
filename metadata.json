@@ -1,0 +1,8 @@
+{
+  "name": "Hair Studio 10 - AI Hair Catalog & Salon App",
+  "description": "Hair Studio 10専用 お客様向けデジタルヘアカタログ＆AIヘアスタイル・シミュレーター。タブレットで来店したお客様自身が最新スタイルやカラーをお試しいただけるセルフ操作アプリ。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
